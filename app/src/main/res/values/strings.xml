@@ -1,0 +1,88 @@
+<resources>
+    <!-- ==================== اسم التطبيق ==================== -->
+    <string name="app_name">سباق الأسئلة</string>
+
+    <!-- ==================== عناوين الشاشات ==================== -->
+    <string name="title_main">سباق الأسئلة</string>
+    <string name="title_teacher">واجهة الأستاذ</string>
+    <string name="title_student">واجهة الطالب</string>
+    <string name="title_join">انضمام للمجموعة</string>
+    <string name="title_rankings">الترتيب النهائي</string>
+    <string name="title_results">النتائج</string>
+
+    <!-- ==================== أزرار ==================== -->
+    <string name="btn_create_quiz">📄 إنشاء اختبار جديد</string>
+    <string name="btn_create_group">👨‍🏫 إنشاء مجموعة (أستاذ)</string>
+    <string name="btn_join_group">📱 انضمام للمجموعة (طالب)</string>
+    <string name="btn_select_file">📂 اختيار ملف الأسئلة</string>
+    <string name="btn_create_group_qr">🔗 إنشاء المجموعة وعرض الباركود</string>
+    <string name="btn_start_quiz">🚀 بدء الاختبار</string>
+    <string name="btn_next_question">⏩ إرسال السؤال التالي</string>
+    <string name="btn_scan_qr">📷 مسح الباركود</string>
+    <string name="btn_join">✅ انضمام للمجموعة</string>
+    <string name="btn_retry">🔄 إعادة المحاولة</string>
+    <string name="btn_exit">🚪 خروج</string>
+    <string name="btn_show_results">📊 عرض النتائج</string>
+
+    <!-- ==================== نصوص وصفية ==================== -->
+    <string name="hint_student_name">أدخل اسمك الثلاثي</string>
+    <string name="hint_select_questions">اختر عدد الأسئلة</string>
+    <string name="label_group_code">🔑 كود المجموعة</string>
+    <string name="label_student_count">👥 عدد الطلاب</string>
+    <string name="label_current_question">📖 السؤال الحالي</string>
+    <string name="label_score">⭐ نقاطي</string>
+    <string name="label_rank">🏆 الترتيب</string>
+    <string name="label_correct_answers">✅ الإجابات الصحيحة</string>
+    <string name="label_wrong_answers">❌ الإجابات الخاطئة</string>
+    <string name="label_time_remaining">⏱️ الوقت المتبقي</string>
+    <string name="label_teacher_name">👨‍🏫 الأستاذ</string>
+    <string name="label_group_info">ℹ️ معلومات المجموعة</string>
+    <string name="label_scan_qr">📱 امسح الباركود للانضمام</string>
+    <string name="label_waiting_students">⏳ انتظار انضمام الطلاب...</string>
+
+    <!-- ==================== رسائل المعلومات ==================== -->
+    <string name="msg_waiting_quiz">⏳ انتظر بدء الاختبار...</string>
+    <string name="msg_time_up">⏰ انتهى الوقت!</string>
+    <string name="msg_correct_answer">✅ إجابة صحيحة!</string>
+    <string name="msg_wrong_answer">❌ إجابة خاطئة!</string>
+    <string name="msg_quiz_finished">🎉 انتهى الاختبار! 🎉</string>
+    <string name="msg_loading_file">📂 جاري تحليل الملف...</string>
+    <string name="msg_file_parsed">✅ تم استخراج %d سؤالاً</string>
+    <string name="msg_questions_selected">✅ سيتم استخدام %d سؤالاً</string>
+    <string name="msg_group_created">✅ تم إنشاء المجموعة بنجاح</string>
+    <string name="msg_joined_success">✅ تم الانضمام بنجاح!</string>
+    <string name="msg_quiz_started">🚀 بدأ الاختبار! حظاً سعيداً</string>
+
+    <string name="msg_question_sent" formatted="false">📨 تم إرسال السؤال %d من %d</string>
+
+    <string name="msg_scan_qr_success">✅ تم مسح الباركود بنجاح</string>
+    <string name="msg_scan_qr_failed">❌ باركود غير صالح</string>
+    <string name="msg_scan_cancelled">تم إلغاء المسح</string>
+    <string name="msg_enter_name">✏️ الرجاء إدخال اسم الطالب</string>
+    <string name="msg_scan_first">📷 الرجاء مسح الباركود أولاً</string>
+    <string name="msg_no_questions">❌ لا توجد أسئلة في الملف</string>
+    <string name="msg_file_error">❌ خطأ في قراءة الملف</string>
+
+    <!-- ==================== رسائل الأخطاء ==================== -->
+    <string name="error_connection">⚠️ خطأ في الاتصال بالشبكة</string>
+    <string name="error_firebase">⚠️ خطأ في الاتصال بقاعدة البيانات</string>
+    <string name="error_no_internet">⚠️ لا يوجد اتصال بالإنترنت</string>
+    <string name="error_camera">⚠️ تعذر فتح الكاميرا</string>
+    <string name="error_permission">⚠️ الرجاء منح أذونات الكاميرا</string>
+    <string name="error_group_not_found">⚠️ المجموعة غير موجودة</string>
+    <string name="error_join_failed">⚠️ فشل الانضمام للمجموعة</string>
+
+    <!-- ==================== عناوين النتائج ==================== -->
+    <string name="result_final_rankings">🏆 النتائج النهائية 🏆</string>
+    <string name="result_winner">🥇 الفائز الأول</string>
+    <string name="result_second">🥈 المركز الثاني</string>
+    <string name="result_third">🥉 المركز الثالث</string>
+    <string name="result_your_rank" formatted="false">📊 ترتيبك: %d من %d</string>
+    <string name="result_your_score">⭐ نقاطك: %d</string>
+    <string name="result_correct_answers">✅ الإجابات الصحيحة: %d</string>
+
+    <!-- ==================== أوقات ==================== -->
+    <string name="time_seconds">ثانية</string>
+    <string name="time_minutes">دقيقة</string>
+
+</resources>
